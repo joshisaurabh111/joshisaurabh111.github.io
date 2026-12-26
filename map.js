@@ -1,12 +1,13 @@
 // [name, lon, lat, hover text]
 const places = [
-  ["Pune", 73.86, 18.52, "<b>India</b><br>University of Pune: 4 years<br>Computer engineering<br>Bitwise: 1 yr 5 mo<br>ETL, SQL, financial data"],
-  ["Binghamton", -75.91, 42.10, "<b>United States</b><br>Binghamton University<br>Master’s, computer science: to Jun 2018<br>Data engineering internship: 7 mo<br>Python, visualisation"],
-  ["Hartford", -72.68, 41.76, "<b>United States</b><br>Cigna: 2 yrs 8 mo<br>Data analysis, insurance"],
-  ["US (city not listed)", -98.5, 39.5, "<b>United States</b><br>The Home Depot: 4 mo<br>Data engineering, retail<br>FINRA: 7 mo<br>BI, financial regulation"],
-  ["Mountain View", -122.08, 37.39, "<b>United States</b><br>Intuit: 1 yr 3 mo<br>Go-to-market analytics, fintech"],
-  ["NRW", 7.0, 51.4, "<b>Germany</b><br>ALDI DX: since Sep 2024<br>Retail, sustainability, analytics"]
-];
+  ["Pune", 73.86, 18.52, "<b>India</b><br>University of Pune, Bachelor's<br>Bitwise: 1.5 yrs<br>Financial Services"],
+  ["Binghamton", -75.91, 42.10, "<b>New York, United States</b><br>State university of New York at Binghamton<br>Master’s"],
+  ["Hartford", -72.68, 41.76, "<b>United States</b><br>Cigna: 2.8 yrs<br>Healthcare, Insurance"],
+  ["Atlanta", -84.38, 33.74, "<b>United States</b><br>The Home Depot: 4 mo<br>Retail, Supply Chain"],
+  ["Virginia", -77.49, 37.54, "<b>United States</b><br>FINRA: 7 mo<br>Financial Regulation"],
+  ["Mountain View", -122.08, 37.39, "<b>United States</b><br>Intuit: 1.3 yrs<br>Go-to-market analytics, Fintech"],
+  ["NRW", 7.0, 51.4, "<b>Germany</b><br>ALDI DX: since Sep 2024<br>Retail, Sustainability, Supply Chain"]
+];s
 // Curved path through the places in time order
 const lon = [], lat = [];
 for (let i = 1; i < places.length; i++) {

@@ -25,9 +25,7 @@ const dots = (size, color, extra) => ({ type: "scattergeo", mode: "markers", lon
 Plotly.newPlot("map", [
   { type: "scattergeo", mode: "lines+markers", lon, lat, marker: { symbol: "arrow", angleref: "previous", size: arrows, color: "#8a4b2a", opacity: 1 }, line: { color: "#8a4b2a", width: 1.5, dash: "dot" }, hoverinfo: "skip" },
   dots(24, "rgba(214,140,40,0.3)", { hoverinfo: "skip" }),
-  dots(10, "#1f3a5f", { text: at(3), hovertemplate: "%{text}<extra></extra>" }),
-  { type: "scattergeo", mode: "text", lon: [places[0][1], places.at(-1)[1]], lat: [places[0][2], places.at(-1)[2]],
-    text: ["<b>Start</b>", "<b>Now</b>"], textposition: ["bottom center", "top center"], hoverinfo: "skip" }
+  dots(10, "#1f3a5f", { text: at(3), hovertemplate: "%{text}<extra></extra>" })
 ], {
   showlegend: false, margin: { l: 0, r: 0, t: 0, b: 0 }, paper_bgcolor: "rgba(0,0,0,0)",
   font: { family: "Ubuntu, sans-serif" }, dragmode: false,

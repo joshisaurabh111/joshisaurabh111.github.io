@@ -8,65 +8,98 @@
 </head>
 <body>
   <header>
-    <h1>Sourabh P Joshi</h1>
-    <p>North Rhine-Westphalia (NRW)</p>
+    <img src="photo.jpg" alt="Sourabh P Joshi" onerror="this.remove()">
+    <div>
+      <h1>Sourabh P Joshi</h1>
+      <p>North Rhine-Westphalia (NRW)</p>
+    </div>
   </header>
 
   <main>
     <section id="about">
       <h2>About</h2>
-      <p>I work across business intelligence, data and product management. With an MS and an MBA, I build data solutions and want to shape projects from the operational side too, while staying hands-on and continuing to learn.</p>
+      <div>
+      <p>I bring global working experience across India, the United States and Germany. I work across business intelligence, data and product management. With an MS and an MBA, I build data solutions and want to shape projects from the operational side too, while staying hands-on and continuing to learn.</p>
+      </div>
     </section>
 
     <section id="company">
       <h2>Company</h2>
+      <div>
       <p>I’m a Senior Expert at ALDI DX, the IT and digital company of the ALDI SÜD Group, which builds digital products and services for employees and customers.</p>
+      </div>
+    </section>
+
+    <section id="journey">
+      <h2>Where I’ve been</h2>
+      <div><div id="map"></div><p>Hover over or tap a dot for details.</p></div>
     </section>
 
     <section id="skills">
       <h2>Skills</h2>
+      <div>
       <ul>
         <li>Git</li>
         <li>Data analytics</li>
         <li>Cross-functional team leadership</li>
       </ul>
+      </div>
     </section>
 
     <section id="experience">
       <h2>Experience</h2>
+      <div>
+      <div class="job">
       <h3>Senior Expert, ALDI DX</h3>
       <p><em>Sep 2024 – present</em></p>
       <p>Sustainability and growth topics from a business and data standpoint, including competitor analytics and dashboards for sustainable product performance.</p>
+      </div>
+      <div class="job">
       <h3>Technical Business Analyst, Intuit</h3>
       <p><em>May 2023 – Jul 2024</em></p>
       <p>Go-to-market data and business analytics for TurboTax, and senior business analyst work with QuickBooks.</p>
+      </div>
+      <div class="job">
       <h3>Business Data Analyst, FINRA</h3>
       <p><em>Jun 2022 – Dec 2022</em></p>
       <p>Built Python (Plotly) and Presto SQL visualisations, modelled standard deviations to pinpoint key indicators, and turned business requirements into SQL reports.</p>
+      </div>
+      <div class="job">
       <h3>Data Engineer, The Home Depot</h3>
       <p><em>Mar 2022 – Jun 2022</em></p>
       <p>Orchestrated data pipelines with Airflow on Google Cloud and migrated from Airflow 1.x to 2.x.</p>
+      </div>
+      <div class="job">
       <h3>Data Analyst, Cigna</h3>
       <p><em>Aug 2019 – Mar 2022</em></p>
+      </div>
+      <div class="job">
       <h3>Data Engineer Intern, Binghamton University</h3>
       <p><em>Jan 2019 – Jul 2019</em></p>
       <p>Analysed data with NumPy and Pandas and visualised it with Plotly, Seaborn and Matplotlib.</p>
+      </div>
+      <div class="job">
       <h3>Data Analyst, Bitwise</h3>
       <p><em>Jul 2015 – Nov 2016</em></p>
       <p>Built ETL pipelines with Ab Initio, wrote complex Teradata SQL, analysed financial data anomalies and created IBM Cognos reports.</p>
+      </div>
+      </div>
     </section>
 
     <section id="education">
       <h2>Education</h2>
+      <div>
       <ul>
         <li>MBA, University of the Cumberlands, Jan 2022 – Oct 2023</li>
         <li>Master’s degree in Computer Science, Binghamton University, 2017 – Jun 2018</li>
         <li>Bachelor of Engineering in Computer Engineering, University of Pune, 2011 – 2015</li>
       </ul>
+      </div>
     </section>
 
     <section id="certifications">
       <h2>Certifications</h2>
+      <div>
       <ul>
         <li>Microsoft Technology Associate: Database Fundamentals</li>
         <li>Tableau Essential Training</li>
@@ -74,7 +107,11 @@
         <li>Strategic Planning Foundations</li>
         <li>SAP ERP Essential Training</li>
       </ul>
+      </div>
     </section>
   </main>
+  <script src="assets/plotly-geo.min.js"></script>
+  <script src="assets/world.js"></script>
+  <script src="map.js"></script>
 </body>
 </html>
